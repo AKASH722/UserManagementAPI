@@ -16,7 +16,7 @@ namespace UserManagementAPI.Models
         public required string LastName { get; set; }
 
         [Required]
-        [EmailAddress]
+        [EmailAddress(ErrorMessage = "Invalid Email Address")]
         public required string Email { get; set; }
     }
 }
