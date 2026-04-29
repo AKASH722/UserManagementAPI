@@ -1,0 +1,55 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# Build results
+publish/
+artifacts/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# ASP.NET
+appsettings.*.json
+secrets.json
+secrets.*.json
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# JetBrains Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Test results
+TestResults/
+*.trx
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# EF Migrations
+Migrations/
+
+# User-specific files
+*.userprefs
